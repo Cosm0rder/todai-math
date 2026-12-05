@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 284" role="img" aria-labelledby="title description">
+  <title id="title">二球の和集合の体積 V</title>
+  <desc id="description">r=0 の極限で 4π/3 となり、r=2 で 8π/3 に達して水平になる。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#26364a"/>
+    </marker>
+  </defs>
+  <rect width="460" height="284" fill="#fff"/>
+  <g stroke="#7c8997" stroke-dasharray="4 5" stroke-width="1">
+    <path d="M77 61 H333"/>
+    <path d="M333 61 V241"/>
+  </g>
+  <g stroke="#26364a" stroke-width="1.6" fill="none">
+    <path d="M76 242 H435" marker-end="url(#arrow)"/>
+    <path d="M77 243 V23" marker-end="url(#arrow)"/>
+    <path d="M73 151 H81 M73 61 H81 M333 238 V246"/>
+  </g>
+  <path d="M77 151 C162.333 106 247.667 61 333 61 H423" fill="none" stroke="#12645b" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="77" cy="151" r="4.4" fill="#fff" stroke="#12645b" stroke-width="2"/>
+  <g fill="#26364a" font-family="serif" font-size="17">
+    <text x="64" y="22" font-style="italic">V</text>
+    <text x="441" y="247" font-style="italic">r</text>
+    <text x="67" y="261">0</text>
+    <text x="328" y="264">2</text>
+    <text x="28" y="157">4π/3</text>
+    <text x="28" y="67">8π/3</text>
+  </g>
+</svg>
